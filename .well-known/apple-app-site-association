@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "XWYL5K73WC.com.atomworks.oobapp",
+        "paths": [ "/verify/*", "/open*", "*" ]
+      }
+    ]
+  }
+}
